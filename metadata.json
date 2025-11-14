@@ -1,0 +1,5 @@
+{
+  "name": "AI Image Generator",
+  "description": "A web application that allows users to input text prompts and generates high-definition images using the Gemini API. The application provides a clean UI, fast image rendering, and the ability to download the generated images.",
+  "requestFramePermissions": []
+}
